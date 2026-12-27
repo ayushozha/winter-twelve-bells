@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#430510">
+<title>Twelve Bells · New Year’s Eve</title>
+<link rel="preload" as="image" href="assets/instrument.png">
+<link rel="preload" as="image" href="assets/ornaments.png">
+<link rel="stylesheet" href="theatre.css">
+<link rel="icon" href="data:,">
+<script src="movement.js" defer></script>
+<script src="show.js" defer></script>
+<script src="evening.js" defer></script>
+</head>
+<body>
+<main>
+<nav aria-label="Game controls">
+<button id="sound" type="button" aria-label="Sound" aria-pressed="true" title="Toggle sound">
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M15 5 8 11H3v10h5l7 6Z" fill="currentColor" stroke-width="1"/><path id="on" d="M21 10q6 6 0 12M25 5q10 11 0 22"/><path id="off" d="m20 12 9 9m0-9-9 9"/></svg>
+</button>
+<button id="help" aria-label="How to play" title="How to play">?</button>
+</nav>
+<h1><canvas id="title" width="548" height="550" aria-hidden="true"></canvas><span>Twelve Bells</span></h1>
+<button id="clock" aria-label="Start the challenge" disabled><canvas width="1152" height="1152" id="dial"></canvas></button>
+<section>
+<p id="cue" role="status">Strike when the hand<br> reaches the lit bell.</p>
+<button id="strike" aria-keyshortcuts="Space" disabled><canvas id="ticket" width="607" height="227" aria-hidden="true"></canvas><strong>Start</strong></button>
+<label id="options"><input type="checkbox" id="practice">Practice</label>
+<div id="settings" hidden>
+<button id="pause">Pause</button>
+<button id="reset">Reset</button>
+</div>
+<div id="result" hidden></div>
+</section>
+<canvas id="ribbons" aria-hidden="true"></canvas>
+</main>
+<dialog id="guide" aria-labelledby="heading">
+<h2 id="heading">How to play</h2>
+<p>At midnight every bell should ring. Press <strong>Start</strong>, then tap the clock, press <strong>Strike</strong> or use the space bar when the red hand reaches the gold arc.</p>
+<p>The hand changes speed and direction. A miss costs one of your three chances. A center hit starts a perfect streak for extra points.</p>
+<p>Check <strong>Practice</strong> for slower swings and unlimited attempts. Use P to pause or resume.</p>
+<details><summary>Credits and trailer</summary>
+<p>Made for Jingle to New Year by OpenAI Codex at Ayush Ojha’s request. Art by OpenAI ImageGen. Brass sound effects use Web Audio. The Source Serif 4 font is licensed under the SIL Open Font License. Motion Studio renders the <a target="_blank" rel="noopener" href="https://winterlabs.srv1165436.hstgr.cloud/twelve-bells/watch.html">trailer</a>.</p></details>
+<button id="back">Back to the clock</button>
+</dialog>
+<noscript>Enable JavaScript to play Twelve Bells.</noscript>
+</body></html>

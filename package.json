@@ -1,0 +1,17 @@
+{
+  "name": "winter-twelve-bells",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Meet the hand at each glowing bell to ring in the New Year. Twelve targets, three chances and an optional slower practice mode.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/twelve-bells/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/twelve-bells/movement.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py twelve-bells"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
